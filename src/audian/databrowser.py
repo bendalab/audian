@@ -1873,7 +1873,7 @@ class DataBrowser(QWidget):
         t1s = secs_to_str(t1)
         file_name = f'{name}-{t0s}-{t1s}.wav'
         formats = available_formats()
-        for f in ['MP3', 'OGG', 'WAV']:
+        for f in ['MP3', 'OGG', 'TXT', 'MAT', 'NPZ', 'HDF5', 'WV', 'WAV']:
             if f in formats:
                 formats.remove(f)
                 formats.insert(0, f)

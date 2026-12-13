@@ -16,7 +16,7 @@ dependencies = [
   "pyqtgraph",
   "SoundFile",
   "sounddevice",
-  "thunderlab>=1.6.0"
+  "thunderlab>=1.9.0"
 ]
 requires-python = ">=3.8"
 authors = [
